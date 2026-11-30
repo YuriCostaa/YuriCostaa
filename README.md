@@ -14,6 +14,8 @@ Estudante do 6º semestre de Engenharia de Software na Universidade Católica de
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
 **Dados**
@@ -38,6 +40,7 @@ Estudante do 6º semestre de Engenharia de Software na Universidade Católica de
 |---|---|---|
 | [ETL de Migração de Clientes](https://github.com/YuriCostaa/etl-migracao-clientes) | Pipeline de migração de cadastro com regras de relevância, transformação, validação por tabelas de check e reconciliação origem x destino (dados fictícios) | Python, SQL, SQLite, pytest |
 | [Robô de Relatório de Vendas](https://github.com/YuriCostaa/robo-relatorio-vendas) | RPA que faz login num portal, baixa a planilha do mês, gera o relatório e envia por Telegram ou webhook, com códigos de saída por tipo de falha | Python, Playwright, openpyxl |
+| [LolLeve](https://github.com/YuriCostaa/LolLeve) | App de desktop para League of Legends que aceita a partida e importa runas, feitiços e build, calculados a partir de partidas de Challenger e Grão-Mestre (APIs oficiais da Riot) | C#, .NET 10, Windows Forms |
 | [Binder Pokémon TCG](https://github.com/YuriCostaa/binder-pokemon-tcg) | App web para acompanhar uma coleção de cartas, com filtros, progresso e PDF das cartas faltantes ([ver online](https://yuricostaa.github.io/binder-pokemon-tcg/)) | HTML, CSS, JavaScript |
 | [Monitoramento de Consumo de Água (API)](https://github.com/YuriCostaa/monitoramento-agua-api) | API REST com autenticação JWT para registro e consulta de leituras de hidrômetros, com dashboard web | Java 17, Spring Boot, Spring Security, JPA, MySQL |
 | [Monitoramento de Água (Banco de Dados)](https://github.com/YuriCostaa/monitoramentodeagua) | Modelagem e scripts SQL (DDL e DML) do banco do sistema de monitoramento | MySQL |
