@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=7">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=7">
-  <img alt="Yuri Campos — Dados, ETL e Back-end" src="./assets/hero-dark.svg?v=7" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/topo-light.svg">
+  <img alt="Yuri Campos — Dados, ETL e Back-end" src="./assets/topo-dark.svg" width="100%">
 </picture>
 
 <br>

@@ -184,7 +184,7 @@ def card(c, idx, nome, desc, stack):
 def main():
     ASSETS.mkdir(exist_ok=True)
     for tema, c in TEMAS.items():
-        (ASSETS / f"hero-{tema}.svg").write_text(hero(c), encoding="utf-8")
+        (ASSETS / f"topo-{tema}.svg").write_text(hero(c), encoding="utf-8")
         (ASSETS / f"pipelines-{tema}.svg").write_text(pipelines(c), encoding="utf-8")
         for i, (slug, nome, desc, stack) in enumerate(PROJETOS):
             (ASSETS / f"projeto-{slug}-{tema}.svg").write_text(card(c, i, nome, desc, stack), encoding="utf-8")
