@@ -189,7 +189,7 @@ def main():
         (ASSETS / f"topo-{tema}.svg").write_text(hero(c), encoding="utf-8")
         (ASSETS / f"pipelines-{tema}.svg").write_text(pipelines(c), encoding="utf-8")
         for i, (slug, nome, desc, stack) in enumerate(PROJETOS):
-            (ASSETS / f"projeto-{slug}-{tema}.svg").write_text(card(c, i, nome, desc, stack), encoding="utf-8")
+            (ASSETS / f"card-{slug}-{tema}.svg").write_text(card(c, i, nome, desc, stack), encoding="utf-8")
     print("ok:", len(list(ASSETS.glob("*.svg"))), "svgs")
 
 
