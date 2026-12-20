@@ -1,53 +1,68 @@
-# Yuri Campos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Yuri Campos — Dados, ETL e Back-end" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-Estudante do 6º semestre de Engenharia de Software na Universidade Católica de Brasília (UCB), com experiência em dados e back-end.
+<br>
 
 - **Estagiário de Migração de Dados na First Decision**: migração de dados entre sistemas com SAP Data Services e Pentaho Data Integration, desenvolvimento de jobs ETL e validação com SQL.
 - **Estagiário na BWA Logística**: automações de extração e tratamento de dados (ETL) e serviços da AWS (S3, EC2, IAM).
 - Estudo e pratico Java (Spring Boot), Python, modelagem de banco de dados e APIs REST.
 
+## Arquitetura de Trabalho
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipelines-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipelines-light.svg">
+  <img alt="Pipeline de migração de dados e roteamento multi-modelo" src="./assets/pipelines-dark.svg" width="100%">
+</picture>
+
 ## Tecnologias
 
 **Linguagens e frameworks**
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1A1529?style=for-the-badge&logo=openjdk&logoColor=A78BFA)
+![Spring](https://img.shields.io/badge/Spring-1A1529?style=for-the-badge&logo=spring&logoColor=A78BFA)
+![Python](https://img.shields.io/badge/Python-1A1529?style=for-the-badge&logo=python&logoColor=A78BFA)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1529?style=for-the-badge&logo=javascript&logoColor=A78BFA)
+![C#](https://img.shields.io/badge/C%23-1A1529?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-1A1529?style=for-the-badge&logo=dotnet&logoColor=A78BFA)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1529?style=for-the-badge&logo=typescript&logoColor=A78BFA)
+![Node.js](https://img.shields.io/badge/Node.js-1A1529?style=for-the-badge&logo=nodedotjs&logoColor=A78BFA)
 
 **Dados**
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![SAP Data Services](https://img.shields.io/badge/SAP_Data_Services-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![Pentaho](https://img.shields.io/badge/Pentaho_PDI-005F9E?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1A1529?style=for-the-badge&logo=mysql&logoColor=F472B6)
+![SQL](https://img.shields.io/badge/SQL-1A1529?style=for-the-badge)
+![SAP Data Services](https://img.shields.io/badge/SAP_Data_Services-1A1529?style=for-the-badge&logo=sap&logoColor=F472B6)
+![Pentaho PDI](https://img.shields.io/badge/Pentaho_PDI-1A1529?style=for-the-badge)
+![pandas](https://img.shields.io/badge/pandas-1A1529?style=for-the-badge&logo=pandas&logoColor=F472B6)
 
 **Cloud e DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-1A1529?style=for-the-badge&logo=amazonwebservices&logoColor=A78BFA)
+![Docker](https://img.shields.io/badge/Docker-1A1529?style=for-the-badge&logo=docker&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-1A1529?style=for-the-badge&logo=git&logoColor=A78BFA)
+![Playwright](https://img.shields.io/badge/Playwright-1A1529?style=for-the-badge&logo=playwright&logoColor=A78BFA)
+![Postman](https://img.shields.io/badge/Postman-1A1529?style=for-the-badge&logo=postman&logoColor=A78BFA)
 
 ## Projetos
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [YzzyAgentAI](https://github.com/YuriCostaa/YzzyAgentAI) | Plugin para o Claude Code que manda tarefas simples para o Gemini (Antigravity CLI) e deixa o Claude Opus para planejar e revisar, escolhendo o modelo pela tarefa e pela cota restante para economizar tokens. Servidor MCP, hooks, failover por cota e registro da economia | TypeScript, Node.js, MCP |
-| [ETL de Migração de Clientes](https://github.com/YuriCostaa/etl-migracao-clientes) | Pipeline de migração de cadastro com regras de relevância, transformação, validação por tabelas de check e reconciliação origem x destino (dados fictícios) | Python, SQL, SQLite, pytest |
-| [LolLeve](https://github.com/YuriCostaa/LolLeve) | App de desktop para League of Legends que aceita a partida e importa runas, feitiços e build, calculados a partir de partidas de Challenger e Grão-Mestre (APIs oficiais da Riot) | C#, .NET 10, Windows Forms |
-| [Robô de Relatório de Vendas](https://github.com/YuriCostaa/robo-relatorio-vendas) | RPA que faz login num portal, baixa a planilha do mês, gera o relatório e envia por Telegram ou webhook, com códigos de saída por tipo de falha | Python, Playwright, openpyxl |
-| [Monitoramento de Consumo de Água (API)](https://github.com/YuriCostaa/monitoramento-agua-api) | API REST com autenticação JWT para registro e consulta de leituras de hidrômetros, com dashboard web | Java 17, Spring Boot, Spring Security, JPA, MySQL |
-| [Binder Pokémon TCG](https://github.com/YuriCostaa/binder-pokemon-tcg) | App web para acompanhar uma coleção de cartas, com filtros, progresso e PDF das cartas faltantes ([ver online](https://yuricostaa.github.io/binder-pokemon-tcg/)) | HTML, CSS, JavaScript |
-| [Monitoramento de Água (Banco de Dados)](https://github.com/YuriCostaa/monitoramentodeagua) | Modelagem e scripts SQL (DDL e DML) do banco do sistema de monitoramento | MySQL |
-| [GRASP](https://github.com/YuriCostaa/GRASP) | Sistema de pedidos de lanchonete aplicando os padrões GRASP Controller e Creator | Java |
+<p align="center">
+<a href="https://github.com/YuriCostaa/YzzyAgentAI"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-yzzyagentai-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-yzzyagentai-light.svg">  <img alt="YzzyAgentAI" src="./assets/projeto-yzzyagentai-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/etl-migracao-clientes"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-etl-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-etl-light.svg">  <img alt="ETL de Migração de Clientes" src="./assets/projeto-etl-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/LolLeve"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-lolleve-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-lolleve-light.svg">  <img alt="LolLeve" src="./assets/projeto-lolleve-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/robo-relatorio-vendas"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-robo-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-robo-light.svg">  <img alt="Robô de Relatório de Vendas" src="./assets/projeto-robo-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/monitoramento-agua-api"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-agua-api-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-agua-api-light.svg">  <img alt="Monitoramento de Consumo de Água (API)" src="./assets/projeto-agua-api-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/binder-pokemon-tcg"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-binder-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-binder-light.svg">  <img alt="Binder Pokémon TCG" src="./assets/projeto-binder-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/monitoramentodeagua"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-agua-db-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-agua-db-light.svg">  <img alt="Monitoramento de Água (Banco de Dados)" src="./assets/projeto-agua-db-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/GRASP"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-grasp-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-grasp-light.svg">  <img alt="GRASP" src="./assets/projeto-grasp-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center"><sub>Binder Pokémon TCG: <a href="https://yuricostaa.github.io/binder-pokemon-tcg/">ver online</a></sub></p>
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/yuricostaa/) · yuricamposvilarino@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri_Campos-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuricostaa/)
+[![E-mail](https://img.shields.io/badge/yuricamposvilarino@gmail.com-1A1529?style=for-the-badge&logo=gmail&logoColor=F472B6)](mailto:yuricamposvilarino@gmail.com)

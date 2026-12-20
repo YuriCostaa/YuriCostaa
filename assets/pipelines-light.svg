@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" role="img" aria-label="Arquitetura de trabalho">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F3FF"/>
+    </linearGradient>
+    <linearGradient id="plinha" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#DB2777" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="90%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#DB2777" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow2" cx="5%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="256" rx="16" fill="url(#pbg)" stroke="#E4DCF7" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="256" rx="16" fill="url(#pglow)"/>
+  <rect x="1" y="1" width="878" height="256" rx="16" fill="url(#pglow2)"/>
+  <rect x="24" y="1" width="440" height="2" rx="1" fill="url(#plinha)"/>
+
+  <circle cx="38" cy="30" r="3.5" fill="#7C3AED"/>
+  <text x="50" y="34" fill="#1C1730" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1">PIPELINE DE MIGRAÇÃO DE DADOS (SAP DATA SERVICES / PENTAHO)</text>
+  <g transform="translate(32, 46)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#7C3AED" opacity="0.9"/>
+    <text x="13" y="25" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">01 · EXTRAÇÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Sistema de Origem</text>
+  </g>
+  <line x1="186" y1="78" x2="195" y2="78" stroke="#A59CC4" stroke-width="1.4"/><polyline points="192,75 195,78 192,81" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(198, 46)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#7C3AED" opacity="0.9"/>
+    <text x="13" y="25" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">02 · RELEVÂNCIA</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Regras de Relevância</text>
+  </g>
+  <line x1="352" y1="78" x2="361" y2="78" stroke="#A59CC4" stroke-width="1.4"/><polyline points="358,75 361,78 358,81" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(364, 46)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#7C3AED" opacity="0.9"/>
+    <text x="13" y="25" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">03 · TRANSFORMAÇÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Jobs ETL BODS &amp; PDI</text>
+  </g>
+  <line x1="518" y1="78" x2="527" y2="78" stroke="#A59CC4" stroke-width="1.4"/><polyline points="524,75 527,78 524,81" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(530, 46)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#7C3AED" opacity="0.9"/>
+    <text x="13" y="25" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">04 · VALIDAÇÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Tabelas de Check</text>
+  </g>
+  <line x1="684" y1="78" x2="693" y2="78" stroke="#A59CC4" stroke-width="1.4"/><polyline points="690,75 693,78 690,81" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(696, 46)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#7C3AED" opacity="0.9"/>
+    <text x="13" y="25" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">05 · RECONCILIAÇÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Origem x Destino SQL</text>
+  </g>
+  <line x1="32" y1="132" x2="848" y2="132" stroke="#E4DCF7" stroke-width="1"/>
+  <circle cx="38" cy="154" r="3.5" fill="#DB2777"/>
+  <text x="50" y="158" fill="#1C1730" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1">ROTEAMENTO MULTI-MODELO NO CLAUDE CODE (YZZYAGENTAI)</text>
+  <g transform="translate(32, 170)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#DB2777" opacity="0.9"/>
+    <text x="13" y="25" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">01 · TAREFA</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Hooks &amp; Servidor MCP</text>
+  </g>
+  <line x1="186" y1="202" x2="195" y2="202" stroke="#A59CC4" stroke-width="1.4"/><polyline points="192,199 195,202 192,205" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(198, 170)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#DB2777" opacity="0.9"/>
+    <text x="13" y="25" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">02 · ROTEAMENTO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Modelo por Tarefa</text>
+  </g>
+  <line x1="352" y1="202" x2="361" y2="202" stroke="#A59CC4" stroke-width="1.4"/><polyline points="358,199 361,202 358,205" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(364, 170)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#DB2777" opacity="0.9"/>
+    <text x="13" y="25" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">03 · DELEGAÇÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Gemini via Antigravity</text>
+  </g>
+  <line x1="518" y1="202" x2="527" y2="202" stroke="#A59CC4" stroke-width="1.4"/><polyline points="524,199 527,202 524,205" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(530, 170)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#DB2777" opacity="0.9"/>
+    <text x="13" y="25" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">04 · FAILOVER</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Troca por Cota</text>
+  </g>
+  <line x1="684" y1="202" x2="693" y2="202" stroke="#A59CC4" stroke-width="1.4"/><polyline points="690,199 693,202 690,205" fill="none" stroke="#A59CC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(696, 170)">
+    <rect width="152" height="64" rx="10" fill="#FFFFFF" stroke="#E2D9F6" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#DB2777" opacity="0.9"/>
+    <text x="13" y="25" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">05 · REVISÃO</text>
+    <text x="13" y="45" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Opus &amp; Economia</text>
+  </g>
+</svg>
