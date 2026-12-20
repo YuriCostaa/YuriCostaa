@@ -64,14 +64,14 @@ def hero(c):
     w, h = 880, 208
     chips = [
         ("First Decision · Estagiário de Migração de Dados", c["p1"]),
-        ("Engenharia de Software · UCB (6º sem)", c["p2"]),
+        ("Engenharia de Software · UCB (7º sem)", c["p2"]),
         ("Brasília, DF", c["p3"]),
     ]
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Yuri Campos">']
     out.append(fundo(w, h, c, "h"))
     out.append(f'  <text x="36" y="46" fill="{c["p1"]}" font-family="{MONO}" font-size="11" font-weight="600" letter-spacing="1.4">DADOS &amp; ETL  ·  BACK-END JAVA  ·  AUTOMAÇÃO &amp; CLOUD</text>')
     out.append(f'  <text x="36" y="88" fill="{c["texto"]}" font-family="{SANS}" font-size="31" font-weight="700" letter-spacing="-0.5">Yuri Campos</text>')
-    out.append(f'  <text x="36" y="120" fill="{c["suave"]}" font-family="{SANS}" font-size="14.5">{t("Estudante do 6º semestre de Engenharia de Software na UCB, com experiência em dados e back-end.")}</text>')
+    out.append(f'  <text x="36" y="120" fill="{c["suave"]}" font-family="{SANS}" font-size="14.5">{t("Estudante do 7º semestre de Engenharia de Software na UCB, com experiência em dados e back-end.")}</text>')
     x = 36
     for txt, cor in chips:
         cw = int(largura(txt, 12) + 44)
