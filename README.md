@@ -50,6 +50,8 @@
 ## Projetos
 
 <p align="center">
+<a href="https://github.com/YuriCostaa/memoria_IA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-memoria-ia-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-memoria-ia-light.svg">  <img alt="memoria-ia" src="./assets/projeto-memoria-ia-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/YuriCostaa/yzzy-scan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-yzzy-scan-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-yzzy-scan-light.svg">  <img alt="yzzy-scan" src="./assets/projeto-yzzy-scan-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/YuriCostaa/YzzyAgentAI"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-yzzyagentai-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-yzzyagentai-light.svg">  <img alt="YzzyAgentAI" src="./assets/projeto-yzzyagentai-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/YuriCostaa/etl-migracao-clientes"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-etl-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-etl-light.svg">  <img alt="ETL de Migração de Clientes" src="./assets/projeto-etl-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/YuriCostaa/LolLeve"><picture>  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-lolleve-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-lolleve-light.svg">  <img alt="LolLeve" src="./assets/projeto-lolleve-dark.svg" width="49%"></picture></a>

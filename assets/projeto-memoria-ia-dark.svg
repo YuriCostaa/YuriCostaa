@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 210" width="436" height="210" role="img" aria-label="memoria-ia">
+  <defs>
+    <linearGradient id="c0bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0B16"/>
+      <stop offset="100%" stop-color="#171226"/>
+    </linearGradient>
+    <linearGradient id="c0linha" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="c0glow" cx="90%" cy="8%" r="60%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c0glow2" cx="5%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c0bg)" stroke="#2A2140" stroke-width="1"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c0glow)"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c0glow2)"/>
+  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#c0linha)"/>
+
+  <text x="24" y="38" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROJETO 01</text>
+  <text x="24" y="64" fill="#F5F3FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">memoria-ia</text>
+  <text x="412" y="38" text-anchor="end" fill="#6E6690" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14">↗</text>
+  <text x="24" y="88" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">Memória local-first e open source para conversas de IA: importa do</text>
+  <text x="24" y="105" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">Claude Code, Antigravity e Muse, busca full-text e deixa qualquer</text>
+  <text x="24" y="122" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">IA em qualquer PC continuar de onde parou. Servidor MCP próprio,</text>
+  <text x="24" y="139" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">extensão de Chrome e mascaramento de segredos</text>
+  <g transform="translate(24, 170)">
+    <rect width="76" height="22" rx="11" fill="#1D1730" stroke="#2F2549" stroke-width="1"/>
+    <text x="38.0" y="15" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Node.js 22</text>
+  </g>
+  <g transform="translate(106, 170)">
+    <rect width="35" height="22" rx="11" fill="#1D1730" stroke="#2F2549" stroke-width="1"/>
+    <text x="17.5" y="15" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">MCP</text>
+  </g>
+  <g transform="translate(147, 170)">
+    <rect width="82" height="22" rx="11" fill="#1D1730" stroke="#2F2549" stroke-width="1"/>
+    <text x="41.0" y="15" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">SQLite FTS5</text>
+  </g>
+  <g transform="translate(235, 170)">
+    <rect width="53" height="22" rx="11" fill="#1D1730" stroke="#2F2549" stroke-width="1"/>
+    <text x="26.5" y="15" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Chrome</text>
+  </g>
+</svg>
