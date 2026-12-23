@@ -1,51 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 210" width="436" height="210" role="img" aria-label="Monitoramento de Consumo de Água (API)">
   <defs>
-    <linearGradient id="c6bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="c7bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#F6F3FF"/>
     </linearGradient>
-    <linearGradient id="c6linha" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="c7linha" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.95"/>
       <stop offset="50%" stop-color="#DB2777" stop-opacity="0.6"/>
       <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="c6glow" cx="90%" cy="8%" r="60%">
+    <radialGradient id="c7glow" cx="90%" cy="8%" r="60%">
       <stop offset="0%" stop-color="#DB2777" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="c6glow2" cx="5%" cy="100%" r="55%">
+    <radialGradient id="c7glow2" cx="5%" cy="100%" r="55%">
       <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c6bg)" stroke="#E4DCF7" stroke-width="1"/>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c6glow)"/>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c6glow2)"/>
-  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#c6linha)"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c7bg)" stroke="#E4DCF7" stroke-width="1"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c7glow)"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c7glow2)"/>
+  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#c7linha)"/>
 
-  <text x="24" y="38" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROJETO 07</text>
+  <text x="24" y="38" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROJETO 08</text>
   <text x="24" y="64" fill="#1C1730" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">Monitoramento de Consumo de Água (API)</text>
   <text x="412" y="38" text-anchor="end" fill="#A59CC4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14">↗</text>
   <text x="24" y="88" fill="#5D5675" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">API REST com autenticação JWT para registro e consulta de leituras</text>
   <text x="24" y="105" fill="#5D5675" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">de hidrômetros, com dashboard web</text>
   <g transform="translate(24, 170)">
     <rect width="59" height="22" rx="11" fill="#F4F0FF" stroke="#E2D9F6" stroke-width="1"/>
-    <text x="29.5" y="15" text-anchor="middle" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Java 17</text>
+    <text x="29.5" y="15" text-anchor="middle" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Java 17</text>
   </g>
   <g transform="translate(89, 170)">
     <rect width="82" height="22" rx="11" fill="#F4F0FF" stroke="#E2D9F6" stroke-width="1"/>
-    <text x="41.0" y="15" text-anchor="middle" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Spring Boot</text>
+    <text x="41.0" y="15" text-anchor="middle" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Spring Boot</text>
   </g>
   <g transform="translate(177, 170)">
     <rect width="106" height="22" rx="11" fill="#F4F0FF" stroke="#E2D9F6" stroke-width="1"/>
-    <text x="53.0" y="15" text-anchor="middle" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Spring Security</text>
+    <text x="53.0" y="15" text-anchor="middle" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Spring Security</text>
   </g>
   <g transform="translate(289, 170)">
     <rect width="35" height="22" rx="11" fill="#F4F0FF" stroke="#E2D9F6" stroke-width="1"/>
-    <text x="17.5" y="15" text-anchor="middle" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">JPA</text>
+    <text x="17.5" y="15" text-anchor="middle" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">JPA</text>
   </g>
   <g transform="translate(330, 170)">
     <rect width="47" height="22" rx="11" fill="#F4F0FF" stroke="#E2D9F6" stroke-width="1"/>
-    <text x="23.5" y="15" text-anchor="middle" fill="#7C3AED" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">MySQL</text>
+    <text x="23.5" y="15" text-anchor="middle" fill="#DB2777" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">MySQL</text>
   </g>
 </svg>
