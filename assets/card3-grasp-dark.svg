@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 210" width="436" height="210" role="img" aria-label="GRASP">
   <defs>
-    <linearGradient id="c10bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="c9bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0E0B16"/>
       <stop offset="100%" stop-color="#171226"/>
     </linearGradient>
-    <linearGradient id="c10linha" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="c9linha" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.95"/>
       <stop offset="50%" stop-color="#F472B6" stop-opacity="0.6"/>
       <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="c10glow" cx="90%" cy="8%" r="60%">
+    <radialGradient id="c9glow" cx="90%" cy="8%" r="60%">
       <stop offset="0%" stop-color="#F472B6" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="c10glow2" cx="5%" cy="100%" r="55%">
+    <radialGradient id="c9glow2" cx="5%" cy="100%" r="55%">
       <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c10bg)" stroke="#2A2140" stroke-width="1"/>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c10glow)"/>
-  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c10glow2)"/>
-  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#c10linha)"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c9bg)" stroke="#2A2140" stroke-width="1"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c9glow)"/>
+  <rect x="1" y="1" width="434" height="208" rx="16" fill="url(#c9glow2)"/>
+  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#c9linha)"/>
 
-  <text x="24" y="38" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROJETO 11</text>
+  <text x="24" y="38" fill="#F472B6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROJETO 10</text>
   <text x="24" y="64" fill="#F5F3FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">GRASP</text>
   <text x="412" y="38" text-anchor="end" fill="#6E6690" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14">↗</text>
   <text x="24" y="88" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">Sistema de pedidos de lanchonete aplicando os padrões GRASP</text>
   <text x="24" y="105" fill="#A9A3C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12">Controller e Creator</text>
   <g transform="translate(24, 170)">
     <rect width="41" height="22" rx="11" fill="#1D1730" stroke="#2F2549" stroke-width="1"/>
-    <text x="20.5" y="15" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Java</text>
+    <text x="20.5" y="15" text-anchor="middle" fill="#F472B6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Java</text>
   </g>
 </svg>

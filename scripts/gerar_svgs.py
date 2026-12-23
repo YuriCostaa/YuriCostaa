@@ -134,17 +134,17 @@ def pipelines(c):
 
 # ----------------------------------------------------------- PROJETOS
 PROJETOS = [
-    ("memoria-ia", "memoria-ia", "Memória local-first e open source para conversas de IA: importa do Claude Code, Antigravity e Muse, busca full-text e deixa qualquer IA em qualquer PC continuar de onde parou. Servidor MCP próprio, extensão de Chrome e mascaramento de segredos", ["Node.js 22", "MCP", "SQLite FTS5", "Chrome"]),
-    ("traduzai", "TraduzAí", "Tradutor para Discord em tempo real: mensagens, bots e botões aparecem em português, com Mostrar original, e o que você escreve sai no idioma escolhido. Plugin BetterDiscord e userscript, com demonstração no navegador", ["JavaScript", "BetterDiscord", "Tampermonkey"]),
-    ("yzzy-scan", "yzzy-scan", "Recon defensivo que orquestra naabu, katana e nuclei, com dashboard dark dos achados e carga em DuckDB via dlt. Só roda com autorização do alvo", ["Python", "nuclei", "DuckDB", "dlt"]),
-    ("yzzyagentai", "YzzyAgentAI", "Plugin para o Claude Code que manda tarefas simples para o Gemini (Antigravity CLI) e deixa o Claude Opus para planejar e revisar, escolhendo o modelo pela tarefa e pela cota restante para economizar tokens. Servidor MCP, hooks, failover por cota e registro da economia", ["TypeScript", "Node.js", "MCP"]),
     ("etl", "ETL de Migração de Clientes", "Pipeline de migração de cadastro com regras de relevância, transformação, validação por tabelas de check e reconciliação origem x destino (dados fictícios)", ["Python", "SQL", "SQLite", "pytest"]),
-    ("lolleve", "LolLeve", "App de desktop para League of Legends que aceita a partida e importa runas, feitiços e build, calculados a partir de partidas de Challenger e Grão-Mestre (APIs oficiais da Riot)", ["C#", ".NET 10", "Windows Forms"]),
-    ("robo", "Robô de Relatório de Vendas", "RPA que faz login num portal, baixa a planilha do mês, gera o relatório e envia por Telegram ou webhook, com códigos de saída por tipo de falha", ["Python", "Playwright", "openpyxl"]),
     ("agua-api", "Monitoramento de Consumo de Água (API)", "API REST com autenticação JWT para registro e consulta de leituras de hidrômetros, com dashboard web", ["Java 17", "Spring Boot", "Spring Security", "JPA", "MySQL"]),
-    ("binder", "Binder Pokémon TCG", "App web para acompanhar uma coleção de cartas, com filtros, progresso e PDF das cartas faltantes", ["HTML", "CSS", "JavaScript"]),
+    ("robo", "Robô de Relatório de Vendas", "RPA que faz login num portal, baixa a planilha do mês, gera o relatório e envia por Telegram ou webhook, com códigos de saída por tipo de falha", ["Python", "Playwright", "openpyxl"]),
+    ("memoria-ia", "memoria-ia", "Memória local-first e open source para conversas de IA: importa do Claude Code, Antigravity e Muse, busca full-text e deixa qualquer IA em qualquer PC continuar de onde parou. Servidor MCP próprio, extensão de Chrome e mascaramento de segredos", ["Node.js 22", "MCP", "SQLite FTS5", "Chrome"]),
+    ("yzzy-scan", "yzzy-scan", "Recon defensivo que orquestra naabu, katana e nuclei, com dashboard dark dos achados e carga em DuckDB via dlt. Só roda com autorização do alvo", ["Python", "nuclei", "DuckDB", "dlt"]),
     ("agua-db", "Monitoramento de Água (Banco de Dados)", "Modelagem e scripts SQL (DDL e DML) do banco do sistema de monitoramento", ["MySQL"]),
+    ("yzzyagentai", "YzzyAgentAI", "Plugin para o Claude Code que manda tarefas simples para o Gemini (Antigravity CLI) e deixa o Claude Opus para planejar e revisar, escolhendo o modelo pela tarefa e pela cota restante para economizar tokens. Servidor MCP, hooks, failover por cota e registro da economia", ["TypeScript", "Node.js", "MCP"]),
+    ("traduzai", "TraduzAí", "Tradutor para Discord em tempo real: mensagens, bots e botões aparecem em português, com Mostrar original, e o que você escreve sai no idioma escolhido. Plugin BetterDiscord e userscript, com demonstração no navegador", ["JavaScript", "BetterDiscord", "Tampermonkey"]),
+    ("lolleve", "LolLeve", "App de desktop para League of Legends que aceita a partida e importa runas, feitiços e build, calculados a partir de partidas de Challenger e Grão-Mestre (APIs oficiais da Riot)", ["C#", ".NET 10", "Windows Forms"]),
     ("grasp", "GRASP", "Sistema de pedidos de lanchonete aplicando os padrões GRASP Controller e Creator", ["Java"]),
+    ("binder", "Binder Pokémon TCG", "App web para acompanhar uma coleção de cartas, com filtros, progresso e PDF das cartas faltantes", ["HTML", "CSS", "JavaScript"]),
 ]
 
 
@@ -190,7 +190,7 @@ def main():
         (ASSETS / f"topo-{tema}.svg").write_text(hero(c), encoding="utf-8")
         (ASSETS / f"pipelines-{tema}.svg").write_text(pipelines(c), encoding="utf-8")
         for i, (slug, nome, desc, stack) in enumerate(PROJETOS):
-            (ASSETS / f"card2-{slug}-{tema}.svg").write_text(card(c, i, nome, desc, stack), encoding="utf-8")
+            (ASSETS / f"card3-{slug}-{tema}.svg").write_text(card(c, i, nome, desc, stack), encoding="utf-8")
     print("ok:", len(list(ASSETS.glob("*.svg"))), "svgs")
 
 
